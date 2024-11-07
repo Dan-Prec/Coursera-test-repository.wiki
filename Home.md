@@ -1,2 +1,2 @@
-Welcome to the Coursera-test-repository wiki!
-Bienvenue sur notre page web !
+# Welcome to the Coursera-test-repository wiki!
+## Bienvenue sur notre page web !
